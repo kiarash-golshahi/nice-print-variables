@@ -1,0 +1,65 @@
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Printed Variable General Styles */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+.printed-variable {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 0 15px;
+  border-radius: 5px;
+}
+.printed-variable div {
+  padding: 15px;
+}
+.printed-variable .variable-display {
+  padding-top: 30px;
+  position: relative;
+}
+.variable-display::after {
+  content: "";
+  width: 100%;
+  height: 1px;
+  opacity: .5;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.printed-variable .variable-type {
+  padding-bottom: 30px;
+}
+
+/* Background Color Classes */
+.silver {
+  color: rgb(82, 82, 82);
+  background-color: rgba(192, 192, 192, 0.662);
+}
+.silver .variable-display::after {
+  background-color: rgb(82, 82, 82);
+}
+.blue {
+  color: rgb(90, 134, 255);
+  background-color: rgba(54, 161, 255, 0.444);
+}
+.blue .variable-display::after {
+  background-color: rgb(90, 134, 255);
+}
+.red {
+  color: rgb(169, 48, 48);
+  background-color: rgba(255, 73, 73, 0.5);
+}
+.red .variable-display::after {
+  background-color: rgb(169, 48, 48);
+}
